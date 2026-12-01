@@ -50,6 +50,12 @@ export function applyShot(state, shot) {
     setPlot(state, 0, 2, 'sunflower', 0.95, 50);
     setPlot(state, 2, 2, 'carrot', 0.8, 45);
     setPlot(state, 4, 2, 'tomato', 0.65, 55);
+    setPlot(state, 1, 2, 'pumpkin', 0.55, 60);
+    setPlot(state, 3, 2, 'berry', 0.45, 70);
+    setPlot(state, 5, 2, 'sunflower', 0.6, 50);
+    setPlot(state, 0, 3, 'carrot', 0.5, 65);
+    setPlot(state, 2, 3, 'tomato', 0.35, 75);
+    setPlot(state, 4, 3, 'berry', 0.7, 55);
     state.harvest = { tomato: 2, carrot: 3, pumpkin: 0, sunflower: 1, berry: 4, moonmelon: 0 };
     state.cursor = { col: 1, row: 0 };
     state.tool = 'water';
