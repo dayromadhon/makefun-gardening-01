@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprout Hollow — a gardening game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2f5233; height: 100%; }
+  body { font-family: sans-serif; }
+  #wrap { width: min(1280px, 100vw); margin: 0 auto; }
+  canvas { display: block; width: 100%; height: auto; image-rendering: auto; cursor: pointer; }
+  #help { color: #cdeac8; text-align: center; font-size: 13px; padding: 8px 12px 12px; line-height: 1.5; }
+  #help b { color: #ffe08a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help">Sprout Hollow — plant seeds, water the beds, harvest when ripe, sell at the market, and finish quests before the season turns. <b>1–6</b> pick a seed · <b>Q</b> switch tool · <b>Space</b> use tool · <b>N</b> end day · <b>B</b> buy seed · <b>X</b> sell all · <b>M</b> mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
